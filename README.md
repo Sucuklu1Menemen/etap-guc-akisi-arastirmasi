@@ -12,7 +12,7 @@ Endüstriyel ve ticari güç sistemlerinde **IEEE Std 3002.2-2018** rehberliğiy
 
 ## İçindekiler
 
-1. [ETAP ve Elektriksel Dijital İkiz Platformu](#1-etap-ve-elektriksel-dijital-i̇kiz-platformu)
+1. [ETAP ve Elektriksel Dijital İkiz Platformu](#1-etap-ve-elektriksel-dijital-ikiz-platformu)
 2. [Yük Akışı (Load Flow) Analizi Temelleri](#2-yük-akışı-load-flow-analizi-temelleri)
 3. [Sayısal Çözüm Yöntemleri ve Mühendislik Modellemesi](#3-sayısal-çözüm-yöntemleri-ve-mühendislik-modellemesi)
 4. [Görsel Takip, Uyarı Sistemi ve Uygulama Akışı](#4-görsel-takip-uyarı-sistemi-ve-uygulama-akışı)
